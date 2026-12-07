@@ -1,0 +1,18 @@
+{
+    "name": "novaandikac030325113/gymguide",
+    "description": "untuk memenuhi tugas uas web desain berupa membuat project, saya membuat project untuk gymguide",
+    "type": "project",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Novaandikac030325113\\Gymguide\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Nova Andika",
+            "email": "novaandika0725@gmail.com"
+        }
+    ],
+    "require": {}
+}
