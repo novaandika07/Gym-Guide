@@ -37,14 +37,35 @@ nav a:hover { color: var(--aksen); }
 
 /* Grid dan kartu */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin: 20px 0; }
-.kartu {
-    background: var(--kartu); border: 1px solid var(--garis); border-radius: 10px;
-    padding: 18px; display: block; transition: transform .15s, border-color .15s;
+.daftar-kartu {
+  display: flex;
+  flex-wrap: wrap; /* otomatis turun ke baris baru kalau kepenuhan */
+  gap: 12px;       /* jarak antar pill */
 }
-.kartu:hover { transform: translateY(-3px); border-color: var(--aksen); }
-.kartu h2, .kartu h3 { margin: 0 0 8px; }
-.kartu p { color: var(--redup); margin: 0 0 12px; }
 
+.kartu {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 22px;
+  border-radius: 999px; /* bikin ujung kapsul/pill */
+  border: 1px solid var(--garis);
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.kartu:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+/* Warna per kategori sesuai gambar kedua */
+.kartu--aesthetic    { background-color: #f472b6; }
+.kartu--glute        { background-color: #2eb88a; }
+.kartu--bodybuilding { background-color: #3b82f6; }
+.kartu--powerlifting { background-color: #8b5cf6; }
+.kartu--fat-loss     { background-color: #f97316; }
 /* Label kecil */
 .tag {
     display: inline-block; background: #2a2f37; color: var(--aksen);
